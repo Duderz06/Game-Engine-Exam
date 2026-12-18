@@ -28,6 +28,14 @@ Dirty Flag
 
 
 
+stuff i forgot to add in the first commit
+
+Top Down Player Movement
+
+changed to only change x position
+
+
+
 stuff from online
 
 https://assetstore.unity.com/packages/tools/gui/editorattributes-269285
