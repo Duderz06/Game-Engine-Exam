@@ -1,12 +1,24 @@
 # Game-Engine-Exam
 
+
+
+controls are 
+
+A for left
+
+D for right
+
+space for shoot
+
+
+
 code reused from stuff
 
 all made in a test scene to copy over to this to get a base for each thing done
 
 all added in the first commit after starting exam
 
-these include - 
+these include -
 
 Singleton Base
 
@@ -72,7 +84,7 @@ i didn't do stuff like the live bar and score as those would be fairly simple an
 
 singleton
 
-used for 
+used for
 
 * keeping track of wave an changing its UI
 * how many enemies to spawn and adding more each wave
@@ -127,7 +139,7 @@ used for
 
 * knowing when an enemy died and to change scene when they are all dead
 
-using an observer is a lot better than just checking each frame if an enemy is dead. it works perfectly for that as it just notifies the observer when they die. 
+using an observer is a lot better than just checking each frame if an enemy is dead. it works perfectly for that as it just notifies the observer when they die.
 
 i did it by having the enemies tell the observer to subscribe them when they spawn in, and alert the observer when they die.
 
