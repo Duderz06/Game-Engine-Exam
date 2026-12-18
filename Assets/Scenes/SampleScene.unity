@@ -1468,7 +1468,7 @@ MonoBehaviour:
   Wave: 1
   AmountOfEnemies: 9
   EnemiesToAdd: 10
-  EnemySpeed: 8
+  EnemySpeed: 2
   EnemySpeedAdd: 2
   TimeBetweenEnemySpawns: 0.75
   TimeBetweenEnemySpawnsAdd: -0.1
