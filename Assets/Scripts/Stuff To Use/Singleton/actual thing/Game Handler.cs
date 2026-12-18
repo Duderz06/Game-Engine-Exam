@@ -10,7 +10,8 @@ public class GameHandler : MonoBehaviour
     public int Wave = 1;
     public int AmountOfEnemies = 5;
     public int EnemiesToAdd = 2;
-
+    public float EnemySpeed = 1f;
+    public float EnemySpeedAdd = 0.25f;
 
     public static GameHandler Instance { get; private set; }
 
@@ -33,6 +34,7 @@ public class GameHandler : MonoBehaviour
 
         Wave++;
         AmountOfEnemies += EnemiesToAdd;
+        EnemySpeed += EnemySpeedAdd;
         SceneManager.LoadScene(SceneName);
 
 

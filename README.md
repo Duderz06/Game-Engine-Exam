@@ -42,3 +42,13 @@ https://assetstore.unity.com/packages/tools/gui/editorattributes-269285
 
 editor attributes plugin for eas of sorting in stuff in inspector
 
+
+
+singleton
+
+used for 
+
+* keeping track of wave an changing its UI
+* how many enemies to spawn and adding more each wave
+* enemy speed and speeding up each wave
+
