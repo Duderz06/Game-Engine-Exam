@@ -1,2 +1,36 @@
 # Game-Engine-Exam
 
+code reused from stuff
+
+all made in a test scene to copy over to this to get a base for each thing done
+
+all added in the first commit after starting exam
+
+these include - 
+
+Singleton Base
+
+Singleton Base Testing
+
+Examples - for plugin
+
+Observer
+
+Observer Teller
+
+Object Pooler Instantiate
+
+Factory
+
+Spawner
+
+Dirty Flag
+
+
+
+stuff from online
+
+https://assetstore.unity.com/packages/tools/gui/editorattributes-269285
+
+editor attributes plugin for eas of sorting in stuff in inspector
+
