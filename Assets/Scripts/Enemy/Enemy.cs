@@ -1,3 +1,4 @@
+using EditorAttributes;
 using System;
 using UnityEngine;
 
@@ -7,12 +8,14 @@ public class Enemy : MonoBehaviour
     private EnemyMovementBoss EMB;
 
 
-    public string String = "I have died";
 
     public event Action<string> Event;
 
     private BeatWaveChecker BWC;
-
+    
+    [Header("death message")]
+    [GUIColor(GUIColor.Red)]
+    public string String = "I have died";
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()

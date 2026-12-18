@@ -1,3 +1,4 @@
+using EditorAttributes;
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
@@ -5,13 +6,22 @@ using static UnityEngine.Rendering.DebugUI;
 
 public class PlayerShootOP : MonoBehaviour
 {
-    public GameObject Obj;
 
+
+    [Header("prefab")]
+    [GUIColor(GUIColor.Green)]
+    public GameObject Obj;
+    [Line]
+
+    [Header("Pool Stuff")]
+    [GUIColor(GUIColor.Blue)]
     public int AmountToSpawn = 10;
     private List<GameObject> ShotPool = new List<GameObject>();
 
     public int WhichObj = 0;
-
+    [Line]
+    [Header("dirty flag thing")]
+    [GUIColor(GUIColor.Brown)]
     private bool CanShoot = false;
     public float Cooldown = 0.25f;
 

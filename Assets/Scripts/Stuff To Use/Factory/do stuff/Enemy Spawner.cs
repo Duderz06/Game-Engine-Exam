@@ -1,3 +1,4 @@
+using EditorAttributes;
 using System.Collections;
 using UnityEngine;
 
@@ -6,11 +7,15 @@ public class EnemySpawner : MonoBehaviour
     private GameHandler GH;
     private EnemyFactory EF;
 
-
+    [Header("transforms")]
+    [GUIColor(GUIColor.Blue)]
     public Transform SpawnPoint;
     public Transform EnemyBoss;
 
+    [Line]
 
+    [Header("variables")]
+    [GUIColor(GUIColor.Green)]
     public float TimeBetween;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
