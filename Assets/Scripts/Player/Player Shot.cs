@@ -43,6 +43,15 @@ public class PlayerShot : MonoBehaviour
 
 
         }
+
+        else if (other.gameObject.CompareTag("Wall"))
+        {
+
+            gameObject.SetActive(false);
+
+
+
+        }
     }
 
 }

@@ -42,6 +42,12 @@ https://assetstore.unity.com/packages/tools/gui/editorattributes-269285
 
 
 
+sprites from spriters resource
+
+https://www.spriters-resource.com/arcade/spaceinv/asset/115520/
+
+
+
 
 
 singleton
@@ -63,19 +69,11 @@ used for
 
 
 
-
-
-
-
 object pooling
 
 used for
 
 * player bullets
-
-
-
-
 
 
 
@@ -95,12 +93,16 @@ used for
 
 
 
-
-
-
-
 dirty flag
 
 * to wait until all bullets have spawned to shoot
 * to add a cooldown to shooting
+
+
+
+
+
+in the last lecture it was said that state would only be on theoretical and not to be added but it seems like you want it here
+
+dont really know what to do
 

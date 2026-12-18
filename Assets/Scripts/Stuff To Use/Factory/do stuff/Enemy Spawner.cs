@@ -10,7 +10,6 @@ public class EnemySpawner : MonoBehaviour
     public Transform SpawnPoint;
     public Transform EnemyBoss;
 
-    public int Num = 0;
 
     public float TimeBetween;
 
@@ -58,6 +57,7 @@ public class EnemySpawner : MonoBehaviour
             return;
         }
 
+        int Num = Random.Range(0, EF.Prefabs.Count);
         GameObject enemy = EF.Spawn(Num, SpawnPoint.position);
 
         enemy.transform.parent = Parent;
