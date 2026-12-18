@@ -36,11 +36,11 @@ changed to only change x position
 
 
 
-stuff from online
+plugin from
 
 https://assetstore.unity.com/packages/tools/gui/editorattributes-269285
 
-editor attributes plugin for eas of sorting in stuff in inspector
+
 
 
 
@@ -51,4 +51,56 @@ used for
 * keeping track of wave an changing its UI
 * how many enemies to spawn and adding more each wave
 * enemy speed and speeding up each wave
+* time between spawning enemies
+
+
+
+factory
+
+used for
+
+* spawning in the enemies
+
+
+
+
+
+
+
+object pooling
+
+used for
+
+* player bullets
+
+
+
+
+
+
+
+plugin
+
+used for
+
+* sorting variables in the inspector
+
+
+
+observer
+
+used for
+
+* knowing when an enemy died and to change scene when they are all dead
+
+
+
+
+
+
+
+dirty flag
+
+* to wait until all bullets have spawned to shoot
+* to add a cooldown to shooting
 

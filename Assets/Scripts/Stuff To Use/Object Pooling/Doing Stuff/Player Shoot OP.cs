@@ -12,6 +12,8 @@ public class PlayerShootOP : MonoBehaviour
 
     public int WhichObj = 0;
 
+    private bool CanShoot = false;
+    public float Cooldown = 0.25f;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -23,7 +25,7 @@ public class PlayerShootOP : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if (Input.GetKeyDown(KeyCode.Space)) {
+        if (Input.GetKey(KeyCode.Space)&&CanShoot) {
 
 
 
@@ -43,9 +45,10 @@ public class PlayerShootOP : MonoBehaviour
             }
 
             Shot.transform.position = transform.position;
-
+             StartCoroutine(ShootCooldown());
 
         }
+
 
 
     }
@@ -69,9 +72,19 @@ public class PlayerShootOP : MonoBehaviour
 
         }
 
+        CanShoot = true;
 
     }
 
 
+    public IEnumerator ShootCooldown(){
+
+        CanShoot = false;
+
+        yield return new WaitForSeconds(Cooldown);
+
+        CanShoot=true;
+    
+    }
 
 }

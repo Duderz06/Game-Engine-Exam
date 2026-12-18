@@ -1,3 +1,4 @@
+using System;
 using UnityEngine;
 
 public class Enemy : MonoBehaviour
@@ -5,11 +6,22 @@ public class Enemy : MonoBehaviour
 
     private EnemyMovementBoss EMB;
 
+
+    public string String = "I have died";
+
+    public event Action<string> Event;
+
+    private BeatWaveChecker BWC;
+
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
         EMB = FindAnyObjectByType<EnemyMovementBoss>();
 
+        BWC = FindAnyObjectByType<BeatWaveChecker>();
+
+        BWC.NewEnemy(this);
 
     }
 
@@ -28,5 +40,17 @@ public class Enemy : MonoBehaviour
     }
 
 
+
+
+    private void OnDestroy()
+    {
+
+        Event?.Invoke(String);
+
+
+    }
+
+
+   
 
 }
